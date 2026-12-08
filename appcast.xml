@@ -8,9 +8,9 @@
             <sparkle:version>12</sparkle:version>
             <sparkle:shortVersionString>0.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload-0.12.zip" length="3306041" type="application/octet-stream" sparkle:edSignature="qWzA6P/I4AIsgXT2FNvzGZEb6+x+3XTIPDh8159xleJgNh2vfczNDWIA3Vc8xIV/afYQeCatUGfjhizSpWFMAg=="/>
+            <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload-0.12.zip" length="3306166" type="application/octet-stream" sparkle:edSignature="S0UQU1mh7XVGrggs/Cvwkxzljz4YxaVNjSCumMFOQphi86bMg8UG8UkpLCv+vOwI2al3t+alXGTToTxVEhTkBA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload12-11.delta" sparkle:deltaFrom="11" length="1458" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b1FS6u94lYwEZy8+y3nly26BhfvWWrrSigmZrk7RRDP551KSclQHC9KEsmKXpZOf62R4QlOQYAK2dJdffdYYCg=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload12-11.delta" sparkle:deltaFrom="11" length="93894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Gdel/5W4JU6yc3ieIs21GxBw/hTWCWG45TENNAf7jSXkduSwEaE4/ex51OHIqWWvzZpXFM0svChwFTONCca6BA=="/>
             </sparkle:deltas>
         </item>
         <item>
