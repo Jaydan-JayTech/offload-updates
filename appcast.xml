@@ -3,6 +3,14 @@
     <channel>
         <title>Offload</title>
         <item>
+            <title>0.13</title>
+            <pubDate>Tue, 08 Dec 2026 14:18:55 +0000</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload-0.13.zip" length="3362016" type="application/octet-stream" sparkle:edSignature="O1uXw6fQGq7c36kHgguHtsVvVtQ2zHl30rNUkYOJ3GvjMgfzFRfFBPCFOP548hiucYz9zztHgEYE5cGd+0gxCA=="/>
+        </item>
+        <item>
             <title>0.12</title>
             <pubDate>Mon, 07 Dec 2026 23:52:35 +0000</pubDate>
             <sparkle:version>12</sparkle:version>
