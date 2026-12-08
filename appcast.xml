@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Offload</title>
+        <item>
+            <title>0.12</title>
+            <pubDate>Mon, 07 Dec 2026 23:52:35 +0000</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload-0.12.zip" length="3306041" type="application/octet-stream" sparkle:edSignature="qWzA6P/I4AIsgXT2FNvzGZEb6+x+3XTIPDh8159xleJgNh2vfczNDWIA3Vc8xIV/afYQeCatUGfjhizSpWFMAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload12-11.delta" sparkle:deltaFrom="11" length="1458" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b1FS6u94lYwEZy8+y3nly26BhfvWWrrSigmZrk7RRDP551KSclQHC9KEsmKXpZOf62R4QlOQYAK2dJdffdYYCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.11</title>
+            <pubDate>Mon, 07 Dec 2026 23:42:52 +0000</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload-0.11.zip" length="3306172" type="application/octet-stream" sparkle:edSignature="yMwHJKaB10MiQRy3XVM4ojBI4TiVItg2THSXhYTQ+6PElM9RhCEwqm8axTMuhL8/qYT4xrNJZ71ZBgeD5pdjAg=="/>
+        </item>
+    </channel>
+</rss>
