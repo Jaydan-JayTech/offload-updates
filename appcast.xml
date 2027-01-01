@@ -1,0 +1,51 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Offload</title>
+        <item>
+            <title>0.20</title>
+            <pubDate>Fri, 01 Jan 2027 04:22:10 +0000</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.20</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload-0.20.zip" length="3668016" type="application/octet-stream" sparkle:edSignature="cg6+ckp75ac0+H9NjCucQ7NjI1tKCHZpr89Sezh7pCu2ohVf3SrYrEKLexvrw6VmAP5/A9UktwLcBxlTl3qkAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload20-19.delta" sparkle:deltaFrom="19" length="350010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VUnFL1cUqaFcR4bvoA6nzx0O/93RStOMEzmoBeV0KeCBC+TIf2BqIGot2QUXQtGCph9/k1feM/aGYWRQH/P9BQ=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload20-18.delta" sparkle:deltaFrom="18" length="548070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7a4jdDQ0TyV4uY+mP9Har9hWjOxJhFo6ONG5e9ZVGb7CPWXABN6oV+SOiFHYhsDbV6ED05m9dS6WNsPkYqtwDA=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload20-17.delta" sparkle:deltaFrom="17" length="578870" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XZwFWhz6SYZariHvQgGLRVzTH7csYemJQR/2mGImQGQf2yy2j0asK8VG/SQaSYvsD54S0G2/EzHcdjOugZm8BQ=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload20-16.delta" sparkle:deltaFrom="16" length="687218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+TXtTr4ysODwzGU9N+8ZgrqxRJgIwGw6BH06lJTgvApQBnXwgUvnB3UoVVX7Sap3CkKXuW5nyJQ9wGw6W8EnBw=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload20-15.delta" sparkle:deltaFrom="15" length="727998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zIN+KSnmHYJmkCoLGhwwzoR/5H8YxpXTrqfbEITUJzGHA1BDPm7lqlczFJRhMMnP2hGMkImAt+0ZumRXAxzUDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.19</title>
+            <pubDate>Fri, 01 Jan 2027 02:55:45 +0000</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload-0.19.zip" length="3649390" type="application/octet-stream" sparkle:edSignature="1mYANZbBydYXIAcV+TUTNJNsec05kCqAyE3aWtKZUKdc4MZp7D2h+G6tQJy61Q4Tavb/4IXn5RIUFBIfVnW3BA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload19-18.delta" sparkle:deltaFrom="18" length="496494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/Pu2MPeSSU4Y+AaroGYy/SrszX6L5nwrw4qft2LbEMsDEbi8F5i8fxvCSArQ3d48mF+IdiWg2spVG7mZ6JeFAA=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload19-17.delta" sparkle:deltaFrom="17" length="536798" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IG5aiKtEsOvIoQnB1pTtgj6mAyug0fxMo8sfquGf6WW0Y6f154ef+djLmFxosE1Fl1OJbvxxK5wx4cC6D8K3DQ=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload19-16.delta" sparkle:deltaFrom="16" length="657838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v8qomwh9sQS8uCu1XKWl5JOnhb+4k11rOW+lj1Uo6F2F5xt/xC7z3XT+PX7rXly+uj50EYfZfd6x/P391ANXBQ=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload19-15.delta" sparkle:deltaFrom="15" length="699794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FQqDddQjExCC5fQpNwnvAbWSTbsNui2IrZ0kCTmKC9QufnCNmY/Au6hyDXT0tpPLFr404aPtuuFm6/LNAUnTBQ=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload19-14.delta" sparkle:deltaFrom="14" length="832530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JI1Wpsy56Lz2d28ESxp/ogQMgvOUn/BGePjAfKjo0QCyn0fHOB9F+kqVAcw2vUSzEIYDb9LDs14n7o+Bl4UlBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.18</title>
+            <pubDate>Wed, 30 Dec 2026 23:21:49 +0000</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload-0.18.zip" length="3547693" type="application/octet-stream" sparkle:edSignature="MdpR5me8fWHbvXKs9RaWwZZM8MJFcstY5c2aYMcjR6Joz+E+JXx2kXHm0r88ozTN5QByr0Ahjn7yXOp5qVehBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload18-17.delta" sparkle:deltaFrom="17" length="319262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PxmE5WwILdXkE6vH47iMGgy/5R/H5ffbh+oCM2dpk2xZizKNjz+7dujR2xk6tD15N0jT1N+E1mKq6PT5eagLCg=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload18-16.delta" sparkle:deltaFrom="16" length="450878" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bJ3gBMNVnNkZRnhwT3yl2zPFCu5A4Hf+nQbM490FmHYIacfRv3ER46CQsnNmCvUJegVYeD86QjidzfPTwWkyAQ=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload18-15.delta" sparkle:deltaFrom="15" length="515270" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="syb8SwR9xQr0Sx0aO1dGjzcJRO2b9yDxKdszJxC61ANg4PRAZhvaP2Fs61/p0827IYFnVwV+USMekAFazAozBw=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload18-14.delta" sparkle:deltaFrom="14" length="754166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CGLxqCY4AMTpwgCv1xMn8gMBnxjJ1aZQq/dYiyPb0/saEbzgsvdBZILV2jTpZjRHpM3UELhN+b8koPoDBHspAw=="/>
+                <enclosure url="https://github.com/Jaydan-JayTech/offload-updates/releases/download/updates/Offload18-13.delta" sparkle:deltaFrom="13" length="854106" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BazzM3dMdVeIY29TwcXPUlOUTCELvFAM00ek28M/dvmB81MdGbVKuMFIO5qB30k/Vru0AH3K4xvCI0e4SMVQAw=="/>
+            </sparkle:deltas>
+        </item>
+    </channel>
+</rss>
